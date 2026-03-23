@@ -1,0 +1,178 @@
+📘 Software Requirements Specification (SRS)
+Fleet Management System
+1. Document Control
+Project Name: Fleet Management System
+Version: 1.0
+Date: 2026-03-23
+Prepared For: Project Stakeholders
+Prepared By: Development Team
+2. Introduction
+2.1 Purpose
+
+This Software Requirements Specification (SRS) document describes the functional and non-functional requirements of the Fleet Management System. It serves as a reference for developers, testers, and stakeholders throughout the system lifecycle including development, deployment, and maintenance.
+
+2.2 Scope
+
+The Fleet Management System is a web-based application designed to manage and monitor fleet operations efficiently.
+
+The system includes:
+
+User authentication and role-based access control (RBAC)
+Vehicle and fuel management
+Utility tracking (water and electricity)
+Inventory and purchasing workflows
+Machine/asset and service request management
+Attendance tracking and notifications
+Dashboard analytics and reporting
+
+Technology Stack:
+
+Frontend: React + Vite + TypeScript
+Backend: Node.js + Express
+Database: MongoDB Atlas
+Backup: SQL Server (Localhost)
+2.3 Definitions
+RBAC: Role-Based Access Control
+API: Application Programming Interface
+JWT: JSON Web Token
+SRS: Software Requirements Specification
+3. Overall Description
+3.1 Product Perspective
+
+This system follows a client-server architecture:
+
+Frontend deployed on Netlify
+Backend deployed on Render
+Database hosted on MongoDB Atlas
+3.2 User Classes and Characteristics
+Role	Description
+Admin	Full system access, manages users and roles
+Fleet Manager	Manages vehicles and fleet operations
+Maintenance Technician	Handles repairs and service tasks
+Inventory Officer	Manages stock and purchasing
+Finance Accountant	Monitors costs and financial data
+Driver Employee	Submits operational and attendance data
+Supervisor Manager	Oversees approvals and monitoring
+3.3 Operating Environment
+Client: Chrome, Edge, Firefox (modern browsers)
+Server: Node.js 20+
+Database: MongoDB Atlas
+Backup DB: SQL Server (NELNA_APP)
+3.4 Constraints
+Requires internet connectivity
+MongoDB Atlas network access must be configured
+Environment variables must be properly set
+3.5 Assumptions and Dependencies
+MongoDB Atlas availability
+Hosting services (Render & Netlify) availability
+Proper API communication (CORS configured correctly)
+4. Functional Requirements
+4.1 Authentication and Authorization
+FR-001: Users shall log in using email and password
+FR-002: System shall generate JWT tokens
+FR-003: RBAC shall be enforced on all protected routes
+FR-004: Users shall access their profile
+4.2 User Management
+FR-010: Admin can create users
+FR-011: Admin can view all users
+FR-012: Duplicate emails are not allowed
+4.3 Vehicle Management
+FR-020: Create, update, view vehicle records
+FR-021: Store vehicle documents metadata
+4.4 Fuel Management
+FR-030: Record fuel entries
+FR-031: Generate fuel consumption reports
+4.5 Utility Management
+FR-040: Manage water meter data
+FR-041: Manage electricity usage
+FR-042: Display and update utility records
+4.6 Inventory and Purchasing
+FR-050: Manage products and suppliers
+FR-051: Create purchase orders
+FR-052: Handle GRN and stock movements
+4.7 Machine/Asset & Service Management
+FR-060: Manage machines/assets
+FR-061: Track service requests
+FR-062: Maintain service history
+4.8 Attendance and Notifications
+FR-070: Submit attendance
+FR-071: Generate system notifications
+4.9 Dashboard and Reports
+FR-080: Provide dashboard summaries
+FR-081: Support report generation
+4.10 Data Backup Transfer
+FR-090: Export MongoDB data to SQL Server
+FR-091: One table per collection (schema: mongo_backup)
+FR-092: Include fields:
+mongo_id
+payload (JSON)
+synced_at
+5. External Interface Requirements
+5.1 User Interface
+Responsive web design
+Dashboard and module-based UI
+Forms and data tables
+5.2 Software Interfaces
+REST API (/api/v1)
+MongoDB connection string
+SQL Server backup integration
+5.3 Communication Interfaces
+HTTPS communication
+Secure MongoDB TLS connections
+6. Non-Functional Requirements
+6.1 Security
+Password hashing required
+Strong JWT secret
+Endpoint-level authorization
+Restricted CORS policy
+6.2 Reliability
+Auto-reconnect to database
+Health check endpoint
+6.3 Performance
+Fast API response times
+Efficient backup processing
+6.4 Maintainability
+Modular architecture
+Environment-based configuration
+6.5 Portability
+Frontend deployable as static site
+Backend supports cloud/container deployment
+7. Data Requirements
+7.1 Primary Database
+Database Name: Fleet_New
+Collections:
+users
+vehicles
+fuel_logs
+utilities
+inventory
+services
+7.2 Backup Database
+SQL Server DB: NELNA_APP
+Schema: mongo_backup
+Structure: One table per collection
+8. Deployment Requirements
+DR-001: Backend env variables:
+MONGODB_URI
+MONGODB_DB_NAME
+JWT_SECRET
+CORS_ORIGIN
+DR-002: Frontend env:
+VITE_API_BASE_URL
+DR-003: MongoDB network access configured
+9. Acceptance Criteria
+AC-001: Users can log in successfully
+AC-002: RBAC works correctly
+AC-003: CRUD operations function without errors
+AC-004: Health endpoint returns DB status
+AC-005: Backup system works correctly
+10. Risks and Mitigation
+Risk	Mitigation
+MongoDB connection issues	Configure IP whitelist
+Wrong environment variables	Use deployment checklist
+Security breaches	Store secrets securely
+11. Future Enhancements
+Incremental backup system
+Audit logs
+Monitoring dashboard
+Automated testing system

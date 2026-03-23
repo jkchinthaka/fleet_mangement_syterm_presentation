@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fleet Management System | Presentation</title>
+  <meta name="description" content="Fleet Management System presentation website showcasing modules, architecture, workflow, and dashboard previews." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWix+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8wYCh9D6j0vR6Yb5Jg5Q5e0siJYxB+Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="preloader" class="preloader" aria-label="Loading website">
+    <div class="loader-orbit">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <p>Loading FleetMatrix Experience...</p>
+  </div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container">
+      <a class="brand" href="#top" aria-label="FleetMatrix Home">
+        <i class="fa-solid fa-truck-front"></i>
+        <span>FleetMatrix</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#architecture" class="nav-link">Architecture</a></li>
+        <li><a href="#gallery" class="nav-link">Screenshots</a></li>
+        <li><a href="#workflow" class="nav-link">Workflow</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+          <i class="fa-regular fa-moon"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="hero-bg-shape shape-a"></div>
+      <div class="hero-bg-shape shape-b"></div>
+
+      <div class="container hero-grid reveal">
+        <div class="hero-copy">
+          <p class="tag">Fleet Management System</p>
+          <h1>Smart Operations Hub for Modern Fleet Teams</h1>
+          <p class="hero-text">
+            A complete web platform to manage vehicles, fuel, utility, attendance, inventory,
+            service workflows, notifications, and analytics from one dashboard.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#gallery">
+              <i class="fa-regular fa-images"></i> View Screenshots
+            </a>
+            <a class="btn btn-outline" href="https://symphonious-daifuku-d9d945.netlify.app/login" target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-play"></i> Live Demo
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/jkchinthaka/fleet_management-systerm.git" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="mini-stat">
+            <span>Total Modules</span>
+            <strong>9+</strong>
+          </div>
+          <div class="mini-stat">
+            <span>Data Source</span>
+            <strong>MongoDB</strong>
+          </div>
+          <div class="mini-stat">
+            <span>Monitoring</span>
+            <strong>Real-Time</strong>
+          </div>
+          <div class="mini-stat">
+            <span>Theme</span>
+            <strong>Light / Dark</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container reveal">
+        <div class="section-head">
+          <p class="eyebrow">About Project</p>
+          <h2>Centralized Fleet Intelligence</h2>
+        </div>
+        <p class="lead">
+          The Fleet Management System is a web application designed to simplify daily fleet operations.
+          It provides secure access, structured records, analytics, and role-based workflows for vehicle,
+          fuel, utility, service, and attendance management.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container reveal">
+        <div class="section-head">
+          <p class="eyebrow">Features</p>
+          <h2>All Core Modules in One Platform</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card"><i class="fa-solid fa-gauge-high"></i><h3>Dashboard</h3><p>Operational KPIs, trends, and quick insights across fleet activities.</p></article>
+          <article class="feature-card"><i class="fa-solid fa-car"></i><h3>Vehicle Management</h3><p>Vehicle registry, status tracking, and profile views with edit workflows.</p></article>
+          <article class="feature-card"><i class="fa-solid fa-gas-pump"></i><h3>Fuel Tracking</h3><p>Fuel logs, cost trends, and efficiency monitoring by vehicle and date.</p></article>
+          <article class="feature-card"><i class="fa-solid fa-bolt"></i><h3>Utility Monitoring</h3><p>Water and electricity records with visual comparison charts.</p></article>
+          <article class="feature-card"><i class="fa-solid fa-boxes-stacked"></i><h3>Inventory</h3><p>Products, suppliers, purchase orders, and stock movement tracking.</p></article>
+          <article class="feature-card"><i class="fa-solid fa-screwdriver-wrench"></i><h3>Service Management</h3><p>Machines, assets, schedules, service logs, and maintenance visibility.</p></article>
+          <article class="feature-card"><i class="fa-regular fa-calendar-check"></i><h3>Attendance</h3><p>Check-in/check-out records with monthly summaries and status history.</p></article>
+          <article class="feature-card"><i class="fa-regular fa-bell"></i><h3>Notifications</h3><p>Threshold-based alerts and stream view for operational anomalies.</p></article>
+          <article class="feature-card"><i class="fa-solid fa-shield-halved"></i><h3>Authentication</h3><p>Secure login and role-aware access controls across modules.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="architecture">
+      <div class="container reveal">
+        <div class="section-head">
+          <p class="eyebrow">System Architecture</p>
+          <h2>Scalable Three-Tier Design</h2>
+        </div>
+
+        <div class="arch-grid">
+          <article class="arch-card">
+            <i class="fa-brands fa-react"></i>
+            <h3>Frontend</h3>
+            <p>React-based dashboard UI with reusable components, chart widgets, and role-specific pages.</p>
+          </article>
+          <article class="arch-card">
+            <i class="fa-brands fa-node-js"></i>
+            <h3>Backend</h3>
+            <p>Node.js/Express API handling authentication, validation, business rules, and modular services.</p>
+          </article>
+          <article class="arch-card">
+            <i class="fa-solid fa-database"></i>
+            <h3>Database</h3>
+            <p>MongoDB collections for vehicles, logs, utility records, attendance, inventory, and alerts.</p>
+          </article>
+        </div>
+
+        <div class="data-flow" aria-label="System flow">
+          <span>Users</span><i class="fa-solid fa-arrow-right"></i>
+          <span>UI Layer</span><i class="fa-solid fa-arrow-right"></i>
+          <span>API Services</span><i class="fa-solid fa-arrow-right"></i>
+          <span>MongoDB</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="technologies">
+      <div class="container reveal">
+        <div class="section-head">
+          <p class="eyebrow">Tech Stack</p>
+          <h2>Technologies Used</h2>
+        </div>
+
+        <div class="chips">
+          <span>React</span>
+          <span>Node.js</span>
+          <span>Express.js</span>
+          <span>MongoDB</span>
+          <span>JWT Auth</span>
+          <span>Chart.js / Recharts</span>
+          <span>REST APIs</span>
+          <span>Netlify / Cloud Deploy</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container reveal">
+        <div class="section-head">
+          <p class="eyebrow">Screenshots</p>
+          <h2>UI Gallery & Dashboard Preview</h2>
+        </div>
+
+        <div class="slider" aria-label="Project screenshot slider">
+          <button class="slider-btn prev" id="prevSlide" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+
+          <div class="slider-track-wrap">
+            <div class="slider-track" id="sliderTrack"></div>
+          </div>
+
+          <button class="slider-btn next" id="nextSlide" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <div class="slider-meta">
+          <div id="slideCaption">Dashboard Overview</div>
+          <div id="slideCount">1 / 1</div>
+        </div>
+
+        <article class="slide-explain">
+          <p class="explain-label">Current Screen</p>
+          <h3 id="slideModule">Dashboard Module</h3>
+          <p id="slideDescription">Overview panel for key fleet metrics and operational trends.</p>
+          <ul class="slide-points" id="slidePoints"></ul>
+        </article>
+
+        <div class="slider-dots" id="sliderDots"></div>
+
+        <div class="thumb-grid" id="thumbGrid"></div>
+
+        <div class="walkthrough-wrap">
+          <h3>One-by-One Screenshot Explanation</h3>
+          <ol class="walkthrough-list" id="walkthroughList"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="roles">
+      <div class="container reveal">
+        <div class="section-head">
+          <p class="eyebrow">User Roles</p>
+          <h2>Role-Based Access and Actions</h2>
+        </div>
+
+        <div class="role-grid">
+          <article><h3>Admin</h3><p>Manages users, modules, access policies, and platform configuration.</p></article>
+          <article><h3>Fleet Manager</h3><p>Oversees vehicles, fuel consumption, schedules, and KPI reporting.</p></article>
+          <article><h3>Driver / Operator</h3><p>Updates vehicle usage, attendance, and assigned service requests.</p></article>
+          <article><h3>Maintenance Team</h3><p>Handles machine service logs, asset tracking, and maintenance cycles.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="workflow">
+      <div class="container reveal">
+        <div class="section-head">
+          <p class="eyebrow">Workflow</p>
+          <h2>How the System Works</h2>
+        </div>
+
+        <div class="timeline">
+          <article><span>1</span><h3>Secure Login</h3><p>Users authenticate and access role-specific modules.</p></article>
+          <article><span>2</span><h3>Record Operations</h3><p>Teams log fuel, utility, attendance, inventory, and service activity.</p></article>
+          <article><span>3</span><h3>Analyze Trends</h3><p>Dashboards and reports visualize cost, usage, and performance metrics.</p></article>
+          <article><span>4</span><h3>Trigger Alerts</h3><p>Notification engine flags threshold violations and required actions.</p></article>
+          <article><span>5</span><h3>Optimize Decisions</h3><p>Managers use insights to improve planning, compliance, and operations.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="preview">
+      <div class="container reveal">
+        <div class="section-head">
+          <p class="eyebrow">Dashboard Preview</p>
+          <h2>At-a-Glance Operational Intelligence</h2>
+        </div>
+
+        <div class="preview-cards">
+          <article>
+            <h3>Fleet KPIs</h3>
+            <p>Vehicle count, fuel totals, active service requests, and utility spend overview.</p>
+          </article>
+          <article>
+            <h3>Trend Analytics</h3>
+            <p>Fuel trend lines and electricity-vs-water comparison charts by period.</p>
+          </article>
+          <article>
+            <h3>Action Center</h3>
+            <p>Recent activity stream and alert thresholds for rapid operational response.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="section footer" id="contact">
+    <div class="container reveal footer-grid">
+      <div class="footer-intro">
+        <p class="footer-tag">Let us connect</p>
+        <h2>Fleet Management System</h2>
+        <p>Built for modern fleet operations with visibility, control, and reliable reporting.</p>
+        <div class="footer-pill-row">
+          <span><i class="fa-solid fa-shield-halved"></i> Secure Access</span>
+          <span><i class="fa-solid fa-chart-line"></i> Live Insights</span>
+          <span><i class="fa-solid fa-gears"></i> Smart Automation</span>
+        </div>
+      </div>
+
+      <div class="footer-contact-card">
+        <h3>Contact & Links</h3>
+        <div class="footer-links">
+          <a href="mailto:chinthakajayaweera1@gmail.com"><i class="fa-regular fa-envelope"></i> chinthakajayaweera1@gmail.com</a>
+          <a href="tel:+94762718923"><i class="fa-solid fa-phone"></i> Call: 0762718923</a>
+          <a href="https://wa.me/94762718923" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp: 0762718923</a>
+          <a href="https://github.com/jkchinthaka/fleet_management-systerm.git" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub Repository</a>
+          <a href="https://symphonious-daifuku-d9d945.netlify.app/login" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-up-right-from-square"></i> Live Demo</a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Chinthaka Jayaweera. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
